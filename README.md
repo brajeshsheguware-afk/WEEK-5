@@ -109,7 +109,7 @@ Patients are categorized into:
 * Heatmap (Correlation matrix)
 
 
-  <img width="604" height="509" alt="image" src="https://github.com/user-attachments/assets/e9e18a37-d9ba-4a7a-8304-d65b2d761fd8" />
+<img width="604" height="509" alt="image" src="https://github.com/user-attachments/assets/e9e18a37-d9ba-4a7a-8304-d65b2d761fd8" />
 
 
 
