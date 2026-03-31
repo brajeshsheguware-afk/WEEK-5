@@ -83,11 +83,23 @@ Patients are categorized into:
 ### 7. DATA VISUALIZATION
 
 * Bar chart (Risk distribution)
+<img width="558" height="495" alt="image" src="https://github.com/user-attachments/assets/29f29930-981f-451e-945b-eba1d6b5d6c8" />
+
 * Pie chart (Percentage of risk levels)
+<img width="412" height="390" alt="image" src="https://github.com/user-attachments/assets/61070b82-052a-470d-b09a-a7134a728745" />
+
 * Histogram (Age distribution)
+<img width="566" height="437" alt="image" src="https://github.com/user-attachments/assets/1c5e116c-5e53-4305-9397-8baaf7783fc4" />
+
 * Scatter plot (Age vs Blood Pressure)
+<img width="570" height="431" alt="image" src="https://github.com/user-attachments/assets/dbaf0274-99f8-4001-9fb5-88e8e2a3e4ae" />
+
 * Box plot (Cholesterol spread)
+<img width="520" height="434" alt="image" src="https://github.com/user-attachments/assets/93a58c11-21b4-4a89-8304-62ac0fe54296" />
+
 * Heatmap (Correlation matrix)
+  <img width="604" height="509" alt="image" src="https://github.com/user-attachments/assets/e9e18a37-d9ba-4a7a-8304-d65b2d761fd8" />
+
 
 ---
 
