@@ -1,4 +1,4 @@
-<h1 align="center"> HEALTHCARE PATIENT ANALYSIS SYSTEM (SYNTHETIC DATA)</h1>
+<h1 align="center"> HEALTHCARE PATIENT ANALYSIS SYSTEM </h1>
 
 <h2>OVERVIEW</h2>
 
@@ -18,7 +18,7 @@ Due to privacy concerns in real-world healthcare data, this system uses **random
 
 ---
 
-## 🛠️ TECHNOLOGIES USED
+<h2>TECHNOLOGIES USED</h2>
 
 * Python
 * Pandas
@@ -28,7 +28,7 @@ Due to privacy concerns in real-world healthcare data, this system uses **random
 
 ---
 
-## 📊 DATASET DETAILS
+<h2>DATASET DETAILS</h2>
 
 The dataset contains **10,000 patient records** with the following attributes:
 
@@ -42,7 +42,7 @@ The dataset contains **10,000 patient records** with the following attributes:
 
 ---
 
-## ⚙️ FEATURES & WORKFLOW
+<h2>FEATURES & WORKFLOW</h2>
 
 ### 1. DATA GENERATION
 
@@ -91,32 +91,18 @@ Patients are categorized into:
 
 ---
 
-## 📈 KEY INSIGHTS
+<h2>KEY INSIGHTS</h2>
 
 * Percentage of high-risk patients
 * Most common risk category
 * Average health metrics per risk group
 * Correlation between vital parameters
 
----
 
-## 🚀 HOW TO RUN
-
-1. Install required libraries:
-
-```
-pip install pandas numpy matplotlib seaborn
-```
-
-2. Run the script:
-
-```
-python healthcare_analysis.py
-```
 
 ---
 
-## 📌 OUTPUT
+##  OUTPUT
 
 * Console-based statistical results
 * Graphical visualizations
@@ -124,7 +110,7 @@ python healthcare_analysis.py
 
 ---
 
-## 🔮 FUTURE IMPROVEMENTS
+## FUTURE IMPROVEMENTS
 
 * Add Machine Learning models for prediction
 * Use real-world datasets (if available)
@@ -133,12 +119,3 @@ python healthcare_analysis.py
 
 ---
 
-## 📄 LICENSE
-
-This project is for **educational purposes only**.
-
----
-
-## 👨‍💻 AUTHOR
-
-Developed as part of a data analysis learning project.
